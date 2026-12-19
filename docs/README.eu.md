@@ -1,5 +1,7 @@
 # gmail-account-creator-2026
 
+![Logo](logo.svg)
+
 **gmail-account-creator-2026** proiektua: Linux, Windows, Android (APK) eta Termux-erako eskuragarri.
 
 - Iturria: https://github.com/BENDER35/gmail-account-creator-2026
